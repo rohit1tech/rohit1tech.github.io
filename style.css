@@ -680,3 +680,46 @@ h1, h2, h3 {
     transform: translateY(0);
   }
 }
+
+
+/* Projects Explore Button */
+
+.projects-explore-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 13px 22px;
+  border-radius: 9px;
+  background: linear-gradient(110deg, #66d6ef, #7da7ff);
+  color: #07111c;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  border: 1px solid transparent;
+  box-shadow: 0 5px 20px rgba(103, 216, 245, 0.12);
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease,
+              filter 0.25s ease;
+}
+
+.projects-explore-btn span {
+  font-size: 17px;
+  transition: transform 0.25s ease;
+}
+
+.projects-explore-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 28px rgba(103, 216, 245, 0.25);
+  filter: brightness(1.08);
+}
+
+.projects-explore-btn:hover span {
+  transform: translate(3px, -3px);
+}
+
+.projects-explore-btn:focus-visible {
+  outline: 2px solid #67d8f5;
+  outline-offset: 4px;
+}
